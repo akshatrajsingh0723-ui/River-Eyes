@@ -1,8 +1,8 @@
-# Render blueprint: one free Node web service running server.js (no npm packages needed).
+# Render Blueprint for River Eyes: one free Node web service running backend/server.js (no npm packages needed).
 # Secrets are NOT stored here: Render asks for them when you create the service.
 services:
   - type: web
-    name: earth-intelligence
+    name: river-eyes
     runtime: node
     plan: free
     buildCommand: "true"
